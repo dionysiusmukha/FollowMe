@@ -2,29 +2,27 @@ export const users = [
   {
     id: 1,
     nickname: "Denis",
-    avatar: "/home/denis/Projects/FollowMe/frontend/src/assets/avatars/boy.png",
+    avatar: "src/assets/avatars/boy.png",
   },
   {
     id: 2,
     nickname: "Sergey",
-    avatar: "/home/denis/Projects/FollowMe/frontend/src/assets/avatars/man.png",
+    avatar: "src/assets/avatars/man.png",
   },
   {
     id: 3,
     nickname: "Grace",
-    avatar: "/home/denis/Projects/FollowMe/frontend/src/assets/avatars/cat.png",
+    avatar: "src/assets/avatars/cat.png",
   },
   {
     id: 4,
     nickname: "EM",
-    avatar:
-      "/home/denis/Projects/FollowMe/frontend/src/assets/avatars/rabbit.png",
+    avatar: "/src/assets/avatars/rabbit.png",
   },
   {
     id: 5,
     nickname: "Alla",
-    avatar:
-      "/home/denis/Projects/FollowMe/frontend/src/assets/avatars/woman.png",
+    avatar: "src/assets/avatars/woman.png",
   },
 ];
 

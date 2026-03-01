@@ -84,7 +84,6 @@ onUnmounted(() => {
 }
 
 .headerSearchInput {
-  background-color: #cac4ce;
   border-radius: 2rem;
   padding: 0.2rem 0.5rem;
 }
@@ -101,7 +100,6 @@ h1:hover {
   position: absolute;
   width: 5rem;
   text-align: center;
-  background-color: #cac4ce;
   margin-left: -1.6rem;
   border: 3px #725ac1 solid;
   border-radius: 5px;
